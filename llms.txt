@@ -1,0 +1,23 @@
+# Artur Hiroki
+
+> Desenvolvedor web freelancer no Brasil. Cria sites, landing pages e aplicações web responsivas, rápidas e focadas em conversão. Atendimento remoto em português.
+
+## Serviços
+- [Criação de sites institucionais e comerciais](https://artur-hiroki-portfolio.vercel.app/#services): estrutura rápida e otimizada para buscas.
+- [Desenvolvimento de landing pages](https://artur-hiroki-portfolio.vercel.app/#services): páginas focadas em conversão.
+- [Aplicações web e PWAs](https://artur-hiroki-portfolio.vercel.app/#services): produtos web com recursos como autenticação e banco de dados.
+- [Projetos selecionados](https://artur-hiroki-portfolio.vercel.app/#projects)
+- [Processo de trabalho](https://artur-hiroki-portfolio.vercel.app/#process)
+- [Perguntas frequentes](https://artur-hiroki-portfolio.vercel.app/#faq)
+- [Contato e solicitação de proposta](https://artur-hiroki-portfolio.vercel.app/#contact)
+
+## Sobre
+Artur Hiroki trabalha de forma independente, do planejamento à implantação. Atende remotamente no Brasil e em português.
+
+## Contato
+- [WhatsApp](https://wa.me/5573999844036)
+- [Instagram](https://instagram.com/artu_rdev)
+- [E-mail](mailto:artur.business.sucess@gmail.com)
+
+## Conteúdo principal
+- [Portfólio de Artur Hiroki](https://artur-hiroki-portfolio.vercel.app/)
